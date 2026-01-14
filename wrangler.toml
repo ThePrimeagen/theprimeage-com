@@ -1,0 +1,25 @@
+name = "theprimeagen-com"
+main = "src/index.tsx"
+compatibility_date = "2024-06-14"
+compatibility_flags = ["nodejs_compat"]
+
+[dev]
+port = 42069
+
+[vars]
+SITE_NAME = "ThePrimeagen.com"
+# Add these in Cloudflare dashboard or via secrets:
+# TWITCH_CLIENT_ID = ""
+# TWITCH_CLIENT_SECRET = ""
+# YOUTUBE_CLIENT_ID = ""
+# YOUTUBE_CLIENT_SECRET = ""
+# SESSION_SECRET = ""
+# THEPRIMEAGEN_TWITCH_ID = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "theprimeagen-db"
+database_id = "placeholder-id"
+
+[triggers]
+crons = ["0 0 * * *"]
